@@ -1,4 +1,4 @@
-# Alto (Vebra / Zoopla)
+# Alto
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Alto — formerly Vebra Alto, and still trading through vebra.com — is the Uni
 
 **Areas:** Real Estate · United Kingdom · PropTech · Property Listings · CRM · Property Management · Rentals · Conveyancing · Estate Agency · Tenancy · Webhook · Event
 
-## Alto (Vebra / Zoopla) on APIs.io
+## Alto on APIs.io
 
-Everything profiled for Alto (Vebra / Zoopla) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alto-vebra/](https://apis.io/providers/alto-vebra/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Alto is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alto-vebra/](https://apis.io/providers/alto-vebra/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (29)
 
@@ -93,7 +93,6 @@ Everything profiled for Alto (Vebra / Zoopla) is published on APIs.io rather tha
 - [Alto (Vebra / Zoopla) Owners API](https://apis.io/apis/alto-vebra/alto-vebra-owners-api/) — The Owners API from Alto (Vebra / Zoopla) — 1 operation(s) for owners.
 - [Alto (Vebra / Zoopla) Parameters API](https://apis.io/apis/alto-vebra/alto-vebra-parameters-api/) — The Parameters API from Alto (Vebra / Zoopla) — 6 operation(s) for parameters.
 - [Alto (Vebra / Zoopla) Partners API](https://apis.io/apis/alto-vebra/alto-vebra-partners-api/) — The Partners API from Alto (Vebra / Zoopla) — 3 operation(s) for partners.
-- [Alto (Vebra / Zoopla) Products API](https://apis.io/apis/alto-vebra/alto-vebra-products-api/) — The Products API from Alto (Vebra / Zoopla) — 4 operation(s) for products.
 - [Alto (Vebra / Zoopla) Reference Checks API](https://apis.io/apis/alto-vebra/alto-vebra-referencechecks-api/) — The ReferenceChecks API from Alto (Vebra / Zoopla) — 2 operation(s) for referencechecks.
 - [Alto (Vebra / Zoopla) Referral API](https://apis.io/apis/alto-vebra/alto-vebra-referral-api/) — The Referral API from Alto (Vebra / Zoopla) — 1 operation(s) for referral.
 - [Alto (Vebra / Zoopla) Referrals API](https://apis.io/apis/alto-vebra/alto-vebra-referrals-api/) — The Referrals API from Alto (Vebra / Zoopla) — 1 operation(s) for referrals.
@@ -101,18 +100,20 @@ Everything profiled for Alto (Vebra / Zoopla) is published on APIs.io rather tha
 - [Alto (Vebra / Zoopla) Sales Progression API](https://apis.io/apis/alto-vebra/alto-vebra-salesprogression-api/) — The SalesProgression API from Alto (Vebra / Zoopla) — 2 operation(s) for salesprogression.
 - [Alto (Vebra / Zoopla) Suppliers API](https://apis.io/apis/alto-vebra/alto-vebra-suppliers-api/) — The Suppliers API from Alto (Vebra / Zoopla) — 3 operation(s) for suppliers.
 - [Alto (Vebra / Zoopla) Tenancies API](https://apis.io/apis/alto-vebra/alto-vebra-tenancies-api/) — The Tenancies API from Alto (Vebra / Zoopla) — 6 operation(s) for tenancies.
-- [Alto (Vebra / Zoopla) File Notes API](https://apis.io/apis/alto-vebra/alto-vebra-file-notes-api/) — The File Notes API from Alto (Vebra / Zoopla) — 4 operation(s) for file notes.
-- [Alto (Vebra / Zoopla) Work Orders API](https://apis.io/apis/alto-vebra/alto-vebra-work-orders-api/) — The Work Orders API from Alto (Vebra / Zoopla) — 3 operation(s) for work orders.
+- [Alto File Notes API](https://apis.io/apis/alto-vebra/alto-vebra-file-notes-api/) — The File Notes API from Alto — 4 operation(s) for file notes.
+- [Alto Products API](https://apis.io/apis/alto-vebra/alto-vebra-products-api/) — The Products API from Alto — 4 operation(s) for products.
+- [Alto Work Orders API](https://apis.io/apis/alto-vebra/alto-vebra-work-orders-api/) — The Work Orders API from Alto — 3 operation(s) for work orders.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (2)
+#### AsyncAPI (3)
 
 Event-driven and webhook contracts.
 
 - [Alto Webhooks](https://apis.io/asyncapis/alto-vebra/alto-vebra-alto-webhooks-asyncapi/)
+- [Alto Vebra Webhooks](https://apis.io/asyncapis/alto-vebra/alto-vebra-webhooks/)
 - [Zoopla Lead Push Service](https://apis.io/asyncapis/alto-vebra/alto-vebra-zoopla-leads-push-asyncapi/)
 
 #### Event channels (2)
@@ -132,7 +133,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Alto Vebra Agentic Access](https://apis.io/agentic-access/alto-vebra/alto-vebra-agentic-access/)
+- [Alto Agentic Access](https://apis.io/agentic-access/alto-vebra/alto-vebra-agentic-access/)
+
+#### JSON Schema (83)
+
+The data models the API reads and writes.
+
+- [AgreedOfferPagedResults](https://apis.io/schemas/alto-vebra/alto-vebra-agreed-offer-paged-results/)
+- [AgreedOfferWithMilestones](https://apis.io/schemas/alto-vebra/alto-vebra-agreed-offer-with-milestones/)
+- [Alto.Appraisal.Api.Models.Requests.CreateAppraisalRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-appraisal-api-models-requests-create-appraisal-request/)
+- [Alto.Contacts.Api.Models.Requests.PostApplicantRequirementRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-requests-post-applicant-requirement-request/)
+- [Alto.Contacts.Api.Models.Requests.PostContactRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-requests-post-contact-request/)
+- [Alto.Contacts.Api.Models.Responses.Contact](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-responses-contact/)
+- [Alto.Contacts.Api.Models.Responses.ParameterValue](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-responses-parameter-value/)
+- [Alto.Contacts.Api.Models.Responses.PatchApplicantRequirement](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-responses-patch-applicant-requirement/)
+- [Alto.Contacts.Api.Models.Responses.PatchPersonResponse](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-responses-patch-person-response/)
+- [Alto.Contacts.Api.Models.Responses.PersonSingle](https://apis.io/schemas/alto-vebra/alto-vebra-alto-contacts-api-models-responses-person-single/)
+- [Alto.Inventory.Api.Domain.AltoKeySet](https://apis.io/schemas/alto-vebra/alto-vebra-alto-inventory-api-domain-alto-key-set/)
+- [Alto.Inventory.Api.Models.Requests.AddInventory](https://apis.io/schemas/alto-vebra/alto-vebra-alto-inventory-api-models-requests-add-inventory/)
+- [Alto.Inventory.Api.Models.Requests.AddKeySetRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-inventory-api-models-requests-add-key-set-request/)
+- [Alto.Inventory.Api.Models.Responses.InventoryDetailItem](https://apis.io/schemas/alto-vebra/alto-vebra-alto-inventory-api-models-responses-inventory-detail-item/)
+- [Alto.Inventory.Api.Models.Responses.InventoryPagedResults](https://apis.io/schemas/alto-vebra/alto-vebra-alto-inventory-api-models-responses-inventory-paged-results/)
+- [Alto.Inventory.Api.Models.Responses.Search.InventorySearchResults](https://apis.io/schemas/alto-vebra/alto-vebra-alto-inventory-api-models-responses-search-inventory-search-results/)
+- [Alto.PropertyManagement.Api.Models.DTOs.ItemCollection1_Alto.PropertyManagement.Api.Models.Responses.Landlord](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-dtos-item-collection1-alto-property-management-api-models-responses-landlord/)
+- [Alto.PropertyManagement.Api.Models.Requests.CreateManagementEventRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-requests-create-management-event-request/)
+- [Alto.PropertyManagement.Api.Models.Requests.CreateProposedTenancyRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-requests-create-proposed-tenancy-request/)
+- [Alto.PropertyManagement.Api.Models.Requests.CreateWorkOrderRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-requests-create-work-order-request/)
+- [Alto.PropertyManagement.Api.Models.Requests.PostTenancyMeterReadingRequest](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-requests-post-tenancy-meter-reading-request/)
+- [Alto.PropertyManagement.Api.Models.Responses.ManagementEvent](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-responses-management-event/)
+- [Alto.PropertyManagement.Api.Models.Responses.PagedResults1_Alto.PropertyManagement.Api.Models.Responses.LandlordListItem](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-responses-paged-results1-alto-property-management-api-models-responses-landlord-list-item/)
+- [Alto.PropertyManagement.Api.Models.Responses.PagedResults1_Alto.PropertyManagement.Api.Models.Responses.ManagementEvent](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-responses-paged-results1-alto-property-management-api-models-responses-management-event/)
+- [Alto.PropertyManagement.Api.Models.Responses.PagedResults1_Alto.PropertyManagement.Api.Models.Responses.Supplier](https://apis.io/schemas/alto-vebra/alto-vebra-alto-property-management-api-models-responses-paged-results1-alto-property-management-api-models-responses-supplier/)
+- …and 58 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alto Vebra Context](https://apis.io/jsonld/alto-vebra/alto-vebra-context/)
 
 #### Collections (4)
 
@@ -147,24 +185,30 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Alto Vebra Alto Api Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-alto-api-overlay/)
-- [Alto Vebra Zoopla Leads Api Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-zoopla-leads-api-overlay/)
-- [Alto Vebra Zoopla Premium Listing Activations Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-zoopla-premium-listing-activations-overlay/)
-- [Alto Vebra Zoopla Weekly Featured Property Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-zoopla-weekly-featured-property-overlay/)
+- [Alto Alto Api Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-alto-api-overlay/)
+- [Alto Zoopla Leads Api Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-zoopla-leads-api-overlay/)
+- [Alto Zoopla Premium Listing Activations Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-zoopla-premium-listing-activations-overlay/)
+- [Alto Zoopla Weekly Featured Property Overlay](https://apis.io/overlays/alto-vebra/alto-vebra-zoopla-weekly-featured-property-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alto API Rules](https://apis.io/rules/alto-vebra/alto-vebra-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Alto Vebra Authentication](https://apis.io/security/alto-vebra/alto-vebra-authentication/)
-- [Alto Vebra Domain Security](https://apis.io/security/alto-vebra/alto-vebra-domain-security/)
-- [Alto Vebra Vulnerability Disclosure](https://apis.io/security/alto-vebra/alto-vebra-vulnerability-disclosure/)
+- [Alto Authentication](https://apis.io/security/alto-vebra/alto-vebra-authentication/)
+- [Alto Domain Security](https://apis.io/security/alto-vebra/alto-vebra-domain-security/)
+- [Alto Vulnerability Disclosure](https://apis.io/security/alto-vebra/alto-vebra-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Alto Vebra Scopes](https://apis.io/scopes/alto-vebra/alto-vebra-scopes/)
+- [Alto Scopes](https://apis.io/scopes/alto-vebra/alto-vebra-scopes/)
 
 ## Where to find this API
 
@@ -229,7 +273,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Alto (Vebra / Zoopla): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Alto: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
