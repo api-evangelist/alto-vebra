@@ -100,9 +100,9 @@ Everything profiled for Alto is published on APIs.io rather than in this reposit
 - [Alto (Vebra / Zoopla) Sales Progression API](https://apis.io/apis/alto-vebra/alto-vebra-salesprogression-api/) — The SalesProgression API from Alto (Vebra / Zoopla) — 2 operation(s) for salesprogression.
 - [Alto (Vebra / Zoopla) Suppliers API](https://apis.io/apis/alto-vebra/alto-vebra-suppliers-api/) — The Suppliers API from Alto (Vebra / Zoopla) — 3 operation(s) for suppliers.
 - [Alto (Vebra / Zoopla) Tenancies API](https://apis.io/apis/alto-vebra/alto-vebra-tenancies-api/) — The Tenancies API from Alto (Vebra / Zoopla) — 6 operation(s) for tenancies.
-- [Alto File Notes API](https://apis.io/apis/alto-vebra/alto-vebra-file-notes-api/) — The File Notes API from Alto — 4 operation(s) for file notes.
-- [Alto Products API](https://apis.io/apis/alto-vebra/alto-vebra-products-api/) — The Products API from Alto — 4 operation(s) for products.
-- [Alto Work Orders API](https://apis.io/apis/alto-vebra/alto-vebra-work-orders-api/) — The Work Orders API from Alto — 3 operation(s) for work orders.
+- [Alto File Notes API](https://apis.io/apis/alto-vebra/alto-vebra-file-notes-api/) — The File Notes API from Alto, for file notes.
+- [Alto Products API](https://apis.io/apis/alto-vebra/alto-vebra-products-api/) — The Products API from Alto, for products.
+- [Alto Work Orders API](https://apis.io/apis/alto-vebra/alto-vebra-work-orders-api/) — The Work Orders API from Alto, for work orders.
 
 ### Published properties
 
